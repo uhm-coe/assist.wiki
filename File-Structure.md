@@ -1,5 +1,5 @@
 ### Current File Structure (as of 3/16/2016)
-This is a basic file structure for Assist. 
+This is a basic file structure for Assist.
 
     assist/
     |  includes/
@@ -22,7 +22,7 @@ This is a basic file structure for Assist.
     |  |  |  fonts.scss
     |  |  |  mixins.scss
     |  |  |  post.scss
-    |  |  |  variable.scss 
+    |  |  |  variable.scss
     |  assets-dist/
     |  |  js/
     |  |  |  bootstrap.min.js
@@ -60,7 +60,7 @@ An example post would be: __2016-03-16-sample-title-here.md__
 # Images folder
 The images folder contains all images used in our articles. Each article will have it’s own image folder within this folder. When creating a new post make sure the image folder name and the article itself are the same.
 
-For example, if I were to write an article titled,  __2016-03-16-sample-title-here.md__ the image folder for this article would be named __2016-03-16-sample-title-here__. 
+For example, if I were to write an article titled,  __2016-03-16-sample-title-here.md__ the image folder for this article would be named __2016-03-16-sample-title-here__.
 
 Naming each individual image is just done by giving using the word “image” followed by the number of the step within the sequence the image is for.
 
@@ -68,13 +68,7 @@ For example, the first image in the __2016-03-16-sample-title-here.md__ post wou
 
 You’ll eventually end up with something like this.
 
-    img/
-    |  2016-03-16-sample-title-here.md
-    |  |  image00.png
-    |  |  image01.png
-    |  |  image02.png
-    |  |  image03.png
-
+[[/images/file-structure/img00.png]]
 
 # Category Folders
 Each category in Assist is a folder containing the category's page. Assist only has 3 categories (__How-to, Strategies, and Troubleshooting__) and therefore only needs 3 folders, each with its own index.html inside.
