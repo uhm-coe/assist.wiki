@@ -1,9 +1,9 @@
 # Front-matter, why does it matter?
 Front matter is used for each post’s metadata. Here you will be listing things such as the post’s Author, date, title, etc. How do we know what is normal text and what is front-matter within a text file? Front matter is declared inside a set of 3 dashes. This set of 3 dashes should always be on the top of each post file, and your markdown content will be below.
 
-If we view a post in our text editor, we should find front-matter tat looks like the image below.
+If we view a post in our text editor, we should find front-matter that looks like the image below.
 
-(add image)
+[[/images/front-matter/img00.png]]
 
 Anything inside this set of 3 dashes will be rendered by Jekyll as front-matter. 
 
@@ -12,19 +12,19 @@ Now let’s break down what each __variable__ in our front matter see what it do
 
 ### layout
 
-(add image)
+[[/images/front-matter/img01.png]]
 
 The layout variable tells Jekyll what template we want this post to use. All posts will always use the ‘post’ template. So this variable will most likely never need to change.
 
 ### title
 
-(add image)
+[[/images/front-matter/img02.png]]
 
 The title variable tells Jekyll what the title of this post will be. This should be a description title, but not too long. 
 
 ### date
 
-(add image)
+[[/images/front-matter/img03.png]]
 
 The date variable tells Jekyll the date that this post was either originally written or updated. This takes the form of __YYYY-MM-DD HH:MM:SS__ (YEAR-MONTH-DAY HOUR:MINUTE:SECOND).
 
@@ -32,7 +32,7 @@ __NOTE: You don’t have to include the HH:MM:SS, this is just to be more accura
 
 ### category
 
-(add image)
+[[/images/front-matter/img04.png]]
 
 The category variable tells Jekyll what category this post belongs to. In Assist, there are currently only 3 categories (as of 3/16/2016) which are: (1) How-to, (2) Strategies, and (3) Troubleshooting.
 
@@ -40,7 +40,7 @@ __NOTE: Each post can only belong to ONE category. Therefore, you should only li
 
 ### tags
 
-(add image)
+[[/images/front-matter/img05.png]]
 
 The tags variable tells Jekyll what tags this post belongs to. Because we usually have more than one tag that a post belongs to, we list the individual tags with a dash followed by a space and the name of the actual tag.
 
@@ -52,7 +52,7 @@ Instead, use one of the tags on the following list:
 
 ### author
 
-(add image)
+[[/images/front-matter/img06.png]]
 
 The author variable tells Jekyll the other of the current post. 
 
@@ -60,19 +60,19 @@ __NOTE: If you ever update a post, make sure to also update the author variable 
 
 ### materials
 
-(add image)
+[[/images/front-matter/img07.png]]
 
 The materials variable tells Jekyll what materials the end-user will need prior to following the article. For example, if your article talks about using the internet, then the materials required would be a __computer, internet connection, etc__.
 
 ### blurb
 
-(add image)
+[[/images/front-matter/img08.png]]
 
 The  blurb  variable gives Jekyll the small blurb of the current post. This should be short but also informative description of the post. No more than 2 sentences if possible.
 
 ### published
 
-(add image)
+[[/images/front-matter/img09.png]]
 
 The published variable tells Jekyll whether you want to make your post published or not. A published post will be live and can be seen by the world. A post that is NOT published (a draft) will not be able to be viewed.
 
