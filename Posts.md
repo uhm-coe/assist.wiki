@@ -27,6 +27,7 @@ For each article in Assist there is a folder that contains images for that artic
 
 __NOTE: The name given to each folder containing images will always match the title of the article that those images are for.__
 
+## Writing the Post
 There are 2 options when creating a new post: Option 1, where you create it from scratch, and Option 2, where you copy and paste an already made post and modify it.
 
 ### Option 1
