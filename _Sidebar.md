@@ -1,1 +1,0 @@
-[Jekyll Documentation](http://jekyllrb.com/docs/home/)
