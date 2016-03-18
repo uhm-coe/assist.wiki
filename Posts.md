@@ -6,9 +6,11 @@ First, let's get an overview of what a post's layout looks like.
 [[/images/posts/img00.png]]
 
 __Orange Container - Front Matter__
+
 Where our [Front Matter](Front-Matter "Front Matter Wiki Page") variables will be declared.
 
 __Blue Container - Markdown__
+
 Where our [Markdown](Markdown "Markdown Wiki Page") content for the article will be written. 
 
 Writing an article in Assist is simple but it still does require a few small details to keep in mind.
