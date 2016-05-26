@@ -1,4 +1,4 @@
-### Current File Structure (as of 3/16/2016)
+### Current File Structure (as of 5/26/2016)
 This is a basic file structure for Assist.
 
     assist/
@@ -35,6 +35,7 @@ This is a basic file structure for Assist.
     |  how-to/
     |  strategies/
     |  troubleshooting/
+    |  wiki-images/
     |  index.html
     |  search.html
     |  404.html
