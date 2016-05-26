@@ -71,6 +71,9 @@ You’ll eventually end up with something like this.
 
 [[/images/file-structure/img00.png]]
 
+# Wiki-Images folder
+The wiki-images folder contains all the images used in the Wiki. 
+
 # Category Folders
 Each category in Assist is a folder containing the category's page. Assist only has 3 categories (__How-to, Strategies, and Troubleshooting__) and therefore only needs 3 folders, each with its own index.html inside.
 
