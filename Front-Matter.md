@@ -3,7 +3,7 @@ Front matter is used for each post’s metadata. Here you will be listing things
 
 If we view a post in our text editor, we should find front-matter that looks like the image below.
 
-[[/images/front-matter/img00.png]]
+![](https://raw.githubusercontent.com/uhm-coe/assist/master/wiki-images/front-matter.png)
 
 Anything inside this set of 3 dashes will be rendered by Jekyll as front-matter. 
 
@@ -29,6 +29,14 @@ The title variable tells Jekyll what the title of this post will be. This should
 The date variable tells Jekyll the date that this post was either originally written or updated. This takes the form of __YYYY-MM-DD HH:MM:SS__ (YEAR-MONTH-DAY HOUR:MINUTE:SECOND).
 
 __NOTE: You don’t have to include the HH:MM:SS, this is just to be more accurate.__
+
+### readtime
+
+![](https://raw.githubusercontent.com/uhm-coe/assist/master/wiki-images/read-time.png)
+
+The readtime variable tells Jekyll what the readtime of this post will be. This will tell the reader how approximately how long in minutes it will take for the reader to read and follow the steps.
+
+_NOTE: Make sure the value is a whole number.
 
 ### category
 
