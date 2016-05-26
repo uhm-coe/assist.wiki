@@ -3,7 +3,7 @@ Front matter is used for each post’s metadata. Here you will be listing things
 
 If we view a post in our text editor, we should find front-matter that looks like the image below.
 
-[[/images/front-matter/img00.png]]
+![](https://raw.githubusercontent.com/uhm-coe/assist/master/wiki-images/front-matter.png)
 
 Anything inside this set of 3 dashes will be rendered by Jekyll as front-matter. 
 
