@@ -36,8 +36,6 @@ __NOTE: You don’t have to include the HH:MM:SS, this is just to be more accura
 
 The readtime variable tells Jekyll what the readtime of this post will be. This will tell the reader how approximately how long in minutes it will take for the reader to read and follow the steps.
 
-_NOTE: Make sure the value is a whole number.
-
 ### category
 
 [[/images/front-matter/img04.png]]
